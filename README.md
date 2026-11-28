@@ -14,7 +14,7 @@ A collaborative project with the obstetrics unit at Sant Joan de Déu Hospital t
 End-to-end data engineering and ML pipeline for housing price prediction in Barcelona. Covers data ingestion, cleaning, standardization, feature engineering, outlier handling and predictive modeling, using Python, Spark, MongoDB, MLflow and Airflow.
 
 
-### [Visualization of fires in Catalonia](https://github.com/DavidGonzalez78/InfoVis-Fires-in-Catalunya-Yunkai-David/tree/main)
+### ◇ [Visualization of fires in Catalonia](https://github.com/DavidGonzalez78/InfoVis-Fires-in-Catalunya-Yunkai-David/tree/main)
 This is an explanatory visualization of fires in Catalonia from 1998 to 2024. We used Python for data preprocessing and management, Altair for chart design, and Streamlit to build the final dashboard, which can be run as a web application. The visualization analyzes the spatial distribution of fires, their evolution over the study period, and their causes.
 
 
