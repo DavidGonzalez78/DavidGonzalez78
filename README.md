@@ -14,34 +14,32 @@ A collaborative project with the obstetrics unit at Sant Joan de Déu Hospital t
 End-to-end data engineering and ML pipeline for housing price prediction in Barcelona. Covers data ingestion, cleaning, standardization, feature engineering, outlier handling and predictive modeling, using Python, Spark, MongoDB, MLflow and Airflow.
 
 
+### [Visualization of fires in Catalonia](https://github.com/DavidGonzalez78/InfoVis-Fires-in-Catalunya-Yunkai-David/tree/main)
+This is an explanatory visualization of fires in Catalonia from 1998 to 2024. We used Python for data preprocessing and management, Altair for chart design, and Streamlit to build the final dashboard, which can be run as a web application. The visualization analyzes the spatial distribution of fires, their evolution over the study period, and their causes.
+
+
 ### ◇ [Aircrafts Data Warehouse ETL Pipeline](https://github.com/DavidGonzalez78/Aircrafts-ETL-project)
 Design and implementation of an ETL pipeline to centralize and restructure an airport-related database. The project includes data cleaning, transformation and UML design, significantly improving the efficiency of obtaining key performance indicators.
-
 
 
 ### ◇ [Liver Patient Classification with Machine Learning](https://github.com/DavidGonzalez78/Liver-patients-classification-ML)
 Exploratory data analysis and preprocessing of a liver patient dataset, followed by the training and comparison of several supervised machine learning models (LDA, QDA, Gaussian Naive Bayes, Random Forest, Logistic Regression and SVM). Model performance is evaluated using multiple metrics, laying the groundwork for a potential clinical decision support system.
 
 
-
 ### ◇ [Multivariate Data Analysis in R](https://github.com/DavidGonzalez78/Automobile-Multivariate-Data-Analysis-R)
 Multivariate analysis of an automobile dataset using dimensionality reduction techniques, clustering methods and discriminant analysis. The project focuses on identifying complex patterns and relationships between vehicle characteristics.
-
 
 
 ### ◇ [Implementation of a Support Vector Machine from Scratch](https://github.com/DavidGonzalez78/Support-Vector-Machine-from-scratch-AMPL/tree/main)
 Implementation of a Support Vector Machine from scratch, solving both its primal and dual optimization problems in AMPL and applying the kernel trick. The implementation was validated using multiple datasets.
 
 
-
 ### ◇ ["Landing in the world of masks" - A 48 hour Game Jam project](https://github.com/DavidGonzalez78/Landing-in-the-world-of-masks)
 A puzzle-adventure game created in under 48 hours for Global Game Jam Barcelona 2026, where the theme was "Mask". You play as an alien who crash-lands on an unknown planet. With the power of masks, you must find a way to repair your ship and return to space. The whole game can also be played at [itch.io](https://daviddev78.itch.io/aterrizaje-forzoso).
 
 
-
 ### ◇ [Criptografia - Treball de Recerca de Batxillerat (2021-2023)](https://github.com/DavidGonzalez78/Treball-De-Recerca-Batxillerat-2022)
 A research project developed during high school at _Institut de Santa Coloma de Farners_. It focuses on cryptography, exploring classical and modern encryption methods, and includes the design and implementation of a custom cipher algorithm.
-
 
 <br>
 
