@@ -18,6 +18,12 @@ End-to-end data engineering and ML pipeline for housing price prediction in Barc
 This is an explanatory visualization of fires in Catalonia from 1998 to 2024. We used Python for data preprocessing and management, Altair for chart design, and Streamlit to build the final dashboard, which can be run as a web application. The visualization analyzes the spatial distribution of fires, their evolution over the study period, and their causes.
 
 
+### [SafeAgent, a Shell Command Classifier](https://github.com/taed2-2627q1-gced-upc/taed2-SafeAgent)
+Design and implementation of an agent that classifies shell commands proposed by an AI coding assistant as ALLOW, ASK or DENY, to prevent dangerous commands to be executed automatically. 
+
+It was built in Python, using DVC to version data and models, MLflow and DagsHub to track the experiments, and CodeBERT and ModernBERT as the transformer models we compared against a simple TF-IDF baseline. Finally, the model is served as a FastAPI endpoint. We prioritized energy efficiency and carbon footprint, code and data quality and mantainability. 
+
+
 ### ◇ [Aircrafts Data Warehouse ETL Pipeline](https://github.com/DavidGonzalez78/Aircrafts-ETL-project)
 Design and implementation of an ETL pipeline to centralize and restructure an airport-related database. The project includes data cleaning, transformation and UML design, significantly improving the efficiency of obtaining key performance indicators.
 
